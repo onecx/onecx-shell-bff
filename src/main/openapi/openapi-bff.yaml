@@ -351,6 +351,10 @@ components:
           type: string
         parent:
           type: string
+        width:
+          type: number
+        height:
+          type: number
     AvailableImageTypes:
       type: object
       properties:
